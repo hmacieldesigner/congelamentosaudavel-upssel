@@ -4,8 +4,8 @@ import { ShieldCheck, Zap, Infinity as InfinityIcon, Plus, Minus, Check, X, Gift
 /* ================================================================
    300 RECEITAS LOW FODMAP — conteúdo e links (edite aqui)
    ================================================================ */
-const LINK_BASICO = 'https://pay.cakto.com.br/n2dki2v';     // ← checkout da Cakto do Básico (R$ 15,90)
-const LINK_COMPLETO = 'https://pay.cakto.com.br/9r5znho'; // ← checkout da Cakto do Completo (R$ 26,90)
+const LINK_BASICO = 'https://pay.cakto.com.br/n2dki2v';     // ← checkout da Cakto do Básico (R$ 10)
+const LINK_COMPLETO = 'https://pay.cakto.com.br/9r5znho'; // ← checkout da Cakto do Completo (R$ 17)
 
 const BANNER = 'https://i.ibb.co/Z32SJW6/banner.jpg';
 const IMG_INDISPENSAVEL = 'https://i.ibb.co/dJzWgbMd/capaindispensavel.jpg';
@@ -106,7 +106,7 @@ const Hero = () => (
         <div className="mt-7 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 justify-center lg:justify-start">
           <div className="text-center sm:text-left leading-tight">
             <div className="text-choco/55 text-sm">De <s>R$ 97</s> por apenas</div>
-            <div className="font-display font-extrabold text-5xl text-vermelho">R$ 15,90</div>
+            <div className="font-display font-extrabold text-5xl text-vermelho">R$ 10</div>
           </div>
           <Botao />
         </div>
@@ -240,7 +240,7 @@ const Ofertas = () => (
           </ul>
           <div className="mt-5 pt-4 border-t border-choco/10 text-center">
             <div className="text-choco/50 text-xs sm:text-sm">De <s>R$ 97</s> por</div>
-            <div className="font-display font-extrabold text-4xl sm:text-5xl">R$ 15,90</div>
+            <div className="font-display font-extrabold text-4xl sm:text-5xl">R$ 10</div>
             <a href={LINK_BASICO} className="mt-4 shimmer block w-full rounded-full bg-verde text-white font-display font-bold uppercase text-[12px] sm:text-sm tracking-wide py-3.5">Comprar agora</a>
           </div>
         </article>
@@ -254,7 +254,7 @@ const Ofertas = () => (
           </ul>
           <div className="mt-5 pt-4 border-t border-choco/10 text-center">
             <div className="text-choco/50 text-xs sm:text-sm">De <s>R$ 187</s> por</div>
-            <div className="font-display font-extrabold text-4xl sm:text-5xl text-vermelho">R$ 26,90</div>
+            <div className="font-display font-extrabold text-4xl sm:text-5xl text-vermelho">R$ 17</div>
             <a href={LINK_COMPLETO} className="mt-4 btn-cta pulsa shimmer block w-full rounded-full font-display font-bold uppercase text-[12px] sm:text-sm tracking-wide py-3.5">Comprar agora</a>
           </div>
         </article>
@@ -329,7 +329,7 @@ const StickyCTA = () => {
     <div className={`md:hidden fixed bottom-0 inset-x-0 z-40 bg-papel/95 backdrop-blur border-t border-choco/10 px-4 py-3 flex items-center justify-between gap-3 transition-transform duration-300 ${show ? 'translate-y-0' : 'translate-y-full'}`}>
       <div className="leading-tight">
         <div className="text-[11px] text-choco/50">De <s>R$ 97</s> por</div>
-        <div className="font-display font-extrabold text-2xl text-vermelho">R$ 15,90</div>
+        <div className="font-display font-extrabold text-2xl text-vermelho">R$ 10</div>
       </div>
       <a href="#ofertas" className="btn-cta shimmer rounded-full px-5 py-3 text-xs font-display font-bold uppercase tracking-wide">Quero as receitas →</a>
     </div>
