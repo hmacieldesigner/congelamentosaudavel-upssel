@@ -4,8 +4,8 @@ import { ShieldCheck, Zap, Infinity as InfinityIcon, Plus, Minus, Check, X, Gift
 /* ================================================================
    300 RICETTE LOW FODMAP (ITALIANO) — conteúdo e links (edite aqui)
    ================================================================ */
-const LINK_BASICO = 'https://CHECKOUT-BASE-IT';     // ← TROCAR pelo checkout Cakto internacional do Base (€ 5)
-const LINK_COMPLETO = 'https://CHECKOUT-COMPLETO-IT'; // ← TROCAR pelo checkout Cakto internacional do Completo (€ 9)
+const LINK_BASICO = 'https://pay.cakto.com.br/7ma4b5q';     // ← checkout Cakto internacional do Base (€ 5)
+const LINK_COMPLETO = 'https://pay.cakto.com.br/arzj8kx'; // ← checkout Cakto internacional do Completo (€ 9)
 
 const BANNER = 'https://i.ibb.co/Z32SJW6/banner.jpg';
 const IMG_INDISPENSAVEL = 'https://i.ibb.co/dJzWgbMd/capaindispensavel.jpg';

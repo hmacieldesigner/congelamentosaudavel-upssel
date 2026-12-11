@@ -4,8 +4,8 @@ import { ShieldCheck, Zap, Infinity as InfinityIcon, Plus, Minus, Check, X, Gift
 /* ================================================================
    300 RECETAS LOW FODMAP (ESPAÑOL) — conteúdo e links (edite aqui)
    ================================================================ */
-const LINK_BASICO = 'https://CHECKOUT-BASICO-ES';     // ← TROCAR pelo checkout Cakto internacional do Básico (US$ 5)
-const LINK_COMPLETO = 'https://CHECKOUT-COMPLETO-ES'; // ← TROCAR pelo checkout Cakto internacional do Completo (US$ 9)
+const LINK_BASICO = 'https://pay.cakto.com.br/3cvhzwc';     // ← checkout Cakto internacional do Básico (US$ 5)
+const LINK_COMPLETO = 'https://pay.cakto.com.br/euymk7s'; // ← checkout Cakto internacional do Completo (US$ 9)
 
 const BANNER = 'https://i.ibb.co/Z32SJW6/banner.jpg';
 const IMG_INDISPENSAVEL = 'https://i.ibb.co/dJzWgbMd/capaindispensavel.jpg';
