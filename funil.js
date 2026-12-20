@@ -10,7 +10,7 @@
 window.FUNIL = {
   segundosParaBotao: 60,          // botão do upsell aparece aos 60s do vídeo
   ofertas: {
-    upsell: { checkout: 'https://pay.cakto.com.br/jceiv4a',   recusa: '6-meses.html' },
+    upsell: { checkout: 'https://pay.cakto.com.br/39j4qgb',   recusa: '1-mes.html' },
     ds6:    { checkout: 'https://pay.cakto.com.br/7qyfs95', recusa: '3-meses.html' },
     ds3:    { checkout: 'https://pay.cakto.com.br/39j4qgb', recusa: '1-mes.html'   },
     ds1:    { checkout: 'https://pay.cakto.com.br/32vngww',   recusa: 'obrigado.html' }

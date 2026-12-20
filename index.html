@@ -20,10 +20,10 @@
   <section class="topo">
     <span class="etiqueta coral">⚠️ Não feche esta página</span>
     <h1>Espera! Seu livro te dá as receitas. <em>O Rangô faz você cozinhar elas.</em></h1>
-    <p class="sub">364 receitas com vídeo, lista de compras automática e cardápio da semana, num app no seu celular.</p>
+    <p class="sub">364 receitas com vídeo, lista de compras automática e cardápio da semana, num app no seu celular. <b>3 meses por R$ 27, só nesta página.</b></p>
 
     <div class="video">
-      <video src="assets/vsl.mp4" poster="assets/poster.jpg" playsinline webkit-playsinline preload="auto" autoplay muted></video>
+      <video src="assets/vsl-3m.mp4" poster="assets/poster.jpg" playsinline webkit-playsinline preload="auto" autoplay muted></video>
       <button class="som" type="button" aria-label="Ativar o som"><span>🔊 Seu vídeo já começou<small>Toque aqui para ouvir</small></span></button>
       <button class="pausa" type="button">▶ Continuar assistindo</button>
       <div class="trilho"><i></i></div>
@@ -31,18 +31,26 @@
   </section>
 
   <!-- tudo abaixo aparece aos 60s do vídeo -->
-  <section class="oferta oculto" data-revelar>
+  <section class="oferta oculto" data-revelar id="oferta">
     <div class="preco">
-      <div class="de">Na loja do app: <s>R$ 224,90/ano</s></div>
       <div class="so">Só nesta página</div>
-      <div class="plano">Rangô completo · 1 ano</div>
-      <div class="valor"><sup>R$</sup>97</div>
-      <div class="det">pagamento único · menos de R$ 0,27 por dia</div>
+      <div class="plano">Rangô completo · 3 meses</div>
+      <div class="valor"><sup>R$</sup>27</div>
     </div>
 
-    <div class="cakto-slot"><!-- COLE AQUI O HTML DO GERADOR DE UPSELL DA CAKTO (oferta R$ 97) --></div>
-    <a class="btn padrao" data-aceitar href="#">SIM, QUERO O RANGÔ COMPLETO POR R$ 97<small>O acesso chega no mesmo e-mail da sua compra</small></a>
-    <p class="micro padrao">🔒 Pagamento único · acesso por 1 ano · garantia de 7 dias</p>
+    <div class="cakto-slot"><div>
+  <cakto-upsell-buttons>
+    <cakto-upsell-accept bg-color="#1f9d55" text-color="#ffffff" upsell-accept-url="https://congelamentosaudavel-upssel.vercel.app/obrigado.html" offer-id="39j4qgb" offer-type="upsell" upsell-reject-url="https://congelamentosaudavel-upssel.vercel.app/1-mes.html">SIM, QUERO 3 MESES POR R$ 27</cakto-upsell-accept>
+    <cakto-upsell-reject upsell-reject-url="https://congelamentosaudavel-upssel.vercel.app/1-mes.html">Não, obrigado. Prefiro ficar só com o livro</cakto-upsell-reject>
+  </cakto-upsell-buttons>
+  <style>
+cakto-upsell-buttons{display:block}
+cakto-upsell-accept::part(button){width:100%;min-height:58px;padding:12px 14px;border:0;border-radius:16px;background:#1f9d55;box-shadow:0 6px 0 #157a40,0 12px 24px #1f9d5555;color:#fff;font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:900;line-height:1.2;cursor:pointer}
+cakto-upsell-reject::part(button){width:100%;min-height:50px;margin-top:14px;padding:12px;border:0;border-radius:14px;background:#d93636;box-shadow:0 4px 0 #a92424;color:#fff;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:800;line-height:1.25;text-decoration:none;cursor:pointer}
+</style>
+  <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</div></div>
+    <a class="btn padrao" data-aceitar href="#">SIM, QUERO 3 MESES POR R$ 27<small>O acesso chega no mesmo e-mail da sua compra</small></a>
     <a class="recusa padrao" data-recusar href="#">Não, obrigado. Prefiro ficar só com o livro</a>
   </section>
 
@@ -77,8 +85,7 @@
   </section>
 
   <section class="oculto" data-revelar>
-    <a class="btn padrao" data-aceitar href="#">SIM, QUERO O RANGÔ COMPLETO POR R$ 97<small>Condição exclusiva desta página</small></a>
-    <a class="recusa padrao" data-recusar href="#">Não, obrigado. Prefiro ficar só com o livro</a>
+    <a class="btn" href="#oferta">QUERO 3 MESES POR R$ 27<small>Voltar para a oferta</small></a>
   </section>
 
   <p class="rodape">Rangô · Seu caderno, sua cozinha, seu ritmo.</p>
