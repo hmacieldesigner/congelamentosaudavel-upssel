@@ -4,8 +4,8 @@ import { ShieldCheck, Zap, Infinity as InfinityIcon, Plus, Minus, Check, X, Gift
 /* ================================================================
    300 RICETTE LOW FODMAP (ITALIANO) — conteúdo e links (edite aqui)
    ================================================================ */
-const LINK_BASICO = 'https://pay.hotmart.com/R108919080C?off=j86cwj5s';     //  checkout Hotmart do Base (€ 5)
-const LINK_COMPLETO = 'https://pay.hotmart.com/R108919080C?off=hzzutc7g'; //  checkout Hotmart do Completo (€ 9)
+const LINK_BASICO = 'https://pay.hotmart.com/R108919080C?off=j86cwj5s&checkoutMode=10';     //  checkout Hotmart do Base (€ 5)
+const LINK_COMPLETO = 'https://pay.hotmart.com/R108919080C?off=hzzutc7g&checkoutMode=10'; //  checkout Hotmart do Completo (€ 9)
 
 const BANNER = 'https://cdn.jsdelivr.net/gh/hmacieldesigner/congelamentosaudavel-upssel@1606f283d88cd0f2d2c5a7f736e3f159881e30ea/lowfodmap-it/img/capa-it.jpg';
 const IMG_INDISPENSAVEL = 'https://i.ibb.co/dJzWgbMd/capaindispensavel.jpg';
